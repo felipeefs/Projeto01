@@ -1,0 +1,58 @@
+h1{
+      font-family: "Open Sans", sans-serif;
+      font-size: 49px;
+      line-height: 56px;
+      font-weight: normal;
+}
+
+h1 span{
+      font-weight: bold;
+}
+
+body{
+      font-family: "Open Sans", sans-serif;
+      text-align: center;
+      margin: 0px;
+}
+
+#hero{
+      width: 592px;
+      height: 579px;
+      margin: 0px auto 72px;
+}
+
+#hero img{
+      margin-bottom: 72px;
+}
+
+span, a{
+      color: #FF9900;
+}
+
+p, #footer{
+      color:#7D7987;
+      font-size: 14px;
+      line-height: 28px;
+}
+
+#balls{
+      display: flex;
+      justify-content: end;
+}
+
+a + a { /* pega o a que tem um a anteriro a ele*/
+      margin-left: 28px;
+}
+
+#line{
+      width:568px;
+      margin: 0px auto 8px;
+      border:1px #eeee solid;
+}
+
+#balls{
+      position: fixed;
+      bottom:0px;
+      right: 0px;
+}
+
